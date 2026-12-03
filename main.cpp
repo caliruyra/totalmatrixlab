@@ -31,16 +31,6 @@ void count_spaces() {
     (void)spaces;
 }
 
-void fibonacci_step() {
-    int f0 = 0, f1 = 1;
-    for (int i = 0; i < 10; ++i) {
-        int next = f0 + f1;
-        f0 = f1;
-        f1 = next;
-    }
-    (void)f1;
-}
-
 void shift_left() {
     unsigned int n = 7u;
     unsigned int shifted = n << 4;
@@ -54,21 +44,16 @@ void is_even() {
 }
 
 extern "C" int ivory_summit();
-extern "C" void prime_crescent();
-extern "C" void misty_meadow();
-extern "C" void serene_maple();
-extern "C" void cobalt_bridge();
+extern "C" void calm_lantern();
+extern "C" void bright_thorn();
 
 int main() {
     average_values();
     sort_small();
     count_spaces();
-    fibonacci_step();
     shift_left();
     is_even();
-    prime_crescent();
-    misty_meadow();
-    serene_maple();
-    cobalt_bridge();
+    calm_lantern();
+    bright_thorn();
     return ivory_summit();
 }
