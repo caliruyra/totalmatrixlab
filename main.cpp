@@ -41,18 +41,34 @@ void fibonacci_step() {
     (void)f1;
 }
 
+void shift_left() {
+    unsigned int n = 7u;
+    unsigned int shifted = n << 4;
+    (void)shifted;
+}
+
+void is_even() {
+    int n = 256;
+    bool even = (n % 2 == 0);
+    (void)even;
+}
+
 extern "C" int ivory_summit();
-extern "C" void noble_orbit();
-extern "C" void verdant_thorn();
-extern "C" void cobalt_grove();
+extern "C" void prime_crescent();
+extern "C" void misty_meadow();
+extern "C" void serene_maple();
+extern "C" void cobalt_bridge();
 
 int main() {
     average_values();
     sort_small();
     count_spaces();
     fibonacci_step();
-    noble_orbit();
-    verdant_thorn();
-    cobalt_grove();
+    shift_left();
+    is_even();
+    prime_crescent();
+    misty_meadow();
+    serene_maple();
+    cobalt_bridge();
     return ivory_summit();
 }
