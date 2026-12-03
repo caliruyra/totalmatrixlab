@@ -43,9 +43,30 @@ void is_even() {
     (void)even;
 }
 
+void fibonacci_step() {
+    int f0 = 0, f1 = 1;
+    for (int i = 0; i < 10; ++i) {
+        int next = f0 + f1;
+        f0 = f1;
+        f1 = next;
+    }
+    (void)f1;
+}
+
+void count_bits() {
+    unsigned int n = 0b10110101u;
+    int bits = 0;
+    while (n != 0) {
+        bits += static_cast<int>(n & 1u);
+        n >>= 1;
+    }
+    (void)bits;
+}
+
 extern "C" int ivory_summit();
-extern "C" void calm_lantern();
-extern "C" void bright_thorn();
+extern "C" void clever_vale();
+extern "C" void prime_orbit();
+extern "C" void amber_marble();
 
 int main() {
     average_values();
@@ -53,7 +74,10 @@ int main() {
     count_spaces();
     shift_left();
     is_even();
-    calm_lantern();
-    bright_thorn();
+    fibonacci_step();
+    count_bits();
+    clever_vale();
+    prime_orbit();
+    amber_marble();
     return ivory_summit();
 }
